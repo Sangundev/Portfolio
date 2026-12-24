@@ -364,8 +364,8 @@
 
     document.body.appendChild(trail);
 
-    const SVG_COUNT = 0;
-    const WEBP_COUNT = 9; // đổi theo số ảnh .webp bạn có
+    const SVG_COUNT = 9; // đổi theo số ảnh .svg bạn có
+    const WEBP_COUNT = 0; // đổi theo số ảnh .webp bạn có
     const list = (count, ext) =>
       Array.from(
         { length: count },
