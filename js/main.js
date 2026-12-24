@@ -268,6 +268,33 @@
     };
   }
 
+  /* Thanh tiến trình cuộn: <i> trong .rail chạy từ trên xuống dưới */
+  function createBar(rail) {
+    const thumb = $("i", rail);
+    const darkEls = [".dark", ".stack", ".end"].map((s) => $(s)).filter(Boolean);
+    let max = 1,
+      darkRanges = [];
+
+    measurers.push(() => {
+      max = Math.max(1, root.scrollHeight - innerHeight);
+      darkRanges = darkEls.map((el) => {
+        const top = el.getBoundingClientRect().top + scrollY;
+        return [top, top + el.offsetHeight];
+      });
+    });
+
+    return (y, on) => {
+      const p = clamp(y / max, 0, 1);
+      thumb.style.top = (p * 100).toFixed(2) + "%";
+      thumb.style.transform = `translateY(${(-p * 100).toFixed(2)}%)`;
+      rail.classList.toggle("on", on);
+      rail.classList.toggle(
+        "lt",
+        darkRanges.some(([a, b]) => y + innerHeight * 0.5 > a && y < b),
+      );
+    };
+  }
+
   /* ---------- 2. Thanh trên, tiêu đề hero, timeline ---------- */
   const hero = $(".hero");
 
@@ -276,7 +303,7 @@
     const tl = $(".tl");
     const tlItems = tl ? $$("li", tl) : [];
     const rail = $(".rail");
-    const dial = rail ? createDial(rail) : null;
+    const dial = rail ? createBar(rail) : null;
     let heroH = 1,
       tlTop = 0,
       lastP = -1,
@@ -337,18 +364,24 @@
 
     document.body.appendChild(trail);
 
-    const SRC = Array.from(
-      { length: 9 },
-      (_, i) => `assets/system/Hover/src_${i + 1}.svg`,
-    );
+    const SVG_COUNT = 0;
+    const WEBP_COUNT = 9; // đổi theo số ảnh .webp bạn có
+    const list = (count, ext) =>
+      Array.from(
+        { length: count },
+        (_, i) => `assets/system/Hover/src_${i + 1}.${ext}`,
+      );
+    const SRC = [...list(WEBP_COUNT, "webp"), ...list(SVG_COUNT, "svg")];
     const GAP = 115; // chuột đi quá bấy nhiêu px thì ra ô mới
     const HOLD = 500; // sau bấy nhiêu ms thì ô bắt đầu thu lại
     const MAX = 12; // số ô tối đa cùng lúc
     const IN = { k: 83, c: 18.2 }; // lò xo lúc bung ra
     const OUT = { k: 320, c: 30 }; // lò xo lúc thu lại
 
-    SRC.forEach((src) => {
-      new Image().src = src;
+    [...SRC].forEach((src) => {
+      const im = new Image();
+      im.onerror = () => SRC.splice(SRC.indexOf(src), 1); // thiếu file thì bỏ qua
+      im.src = src;
     });
 
     let size = 165;
@@ -504,17 +537,16 @@
 
     // thứ tự theo thẻ: Website, Mobile, Branding
     const LINKS = [
-      "detail.html?p=website",
-      "detail.html?p=mobile",
-      "https://sangundev.github.io/Showcase/index.html",
+      "https://sangundev.github.io/Showcase/detail.html?p=website-details-1",
+      "https://sangundev.github.io/Showcase/detail.html?p=app-1",
+      "https://sangundev.github.io/Showcase/home/other",
     ];
 
     cards.forEach((c, i) => {
       c.style.cursor = "pointer";
-      c.addEventListener("click", () => {
-        if (LINKS[i].startsWith("http"))
-          window.open(LINKS[i], "_blank", "noopener"); // GitHub: tab mới
-        else window.location.href = LINKS[i]; // details: cùng tab
+      c.addEventListener("click", (e) => {
+        if (e.target.closest("a")) return; // thẻ <a> tự mở, tránh mở 2 tab
+        window.open(LINKS[i], "_blank", "noopener");
       });
     });
 
@@ -550,7 +582,7 @@
         lastK[i] = k;
         c.style.transform = k ? `scale(${(1 - k * SHRINK).toFixed(4)})` : "";
         c.style.opacity = k ? (1 - k * FADE).toFixed(3) : "";
-        c.style.borderRadius = k ? (k * 32).toFixed(1) + "px" : "";
+        c.style.visibility = k === 1 ? "hidden" : ""; // mờ hẳn rồi thì khỏi vẽ
       });
     });
   }

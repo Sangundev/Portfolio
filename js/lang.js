@@ -36,52 +36,56 @@
     // Kinh nghiệm
     "Learning and building across school, studios and product teams.":
       "Học hỏi và xây dựng từ giảng đường, studio đến đội ngũ sản phẩm.",
-    "From design foundations to shipping websites, apps and brands.":
-      "Từ nền tảng thiết kế đến việc hoàn thiện website, ứng dụng và thương hiệu.",
+    "From a software engineering foundation to digital products and brands.":
+      "Từ nền tảng kỹ thuật phần mềm đến việc hoàn thiện sản phẩm số và thương hiệu.",
     "Aug 2023 — Mar 2024": "08/2023 — 03/2024",
     "Apr 2026 — Present": "04/2026 — Nay",
-    Freelance: "Tự do",
-    "Designing business websites, brand and e-commerce visuals for clients in Vietnam and China.":
-      "Thiết kế website doanh nghiệp, hình ảnh thương hiệu và thương mại điện tử cho khách hàng tại Việt Nam và Trung Quốc.",
+    Freelance: "Freelance",
+    "Partnering with Dudi Studio and Nors Digital on websites for clients in Vietnam and China, plus brand and e-commerce visuals.":
+      "Hợp tác với Dudi Studio, Nors Digital làm website cho khách tại Việt Nam và Trung Quốc, cùng hình ảnh thương hiệu và thương mại điện tử.",
     "Apr 2024 — Oct 2024": "04/2024 — 10/2024",
     "Nov 2024 — Feb 2026": "11/2024 — 02/2026",
     "Bachelor of Software Engineering": "Cử nhân Kỹ thuật phần mềm",
-    "Ho Chi Minh City University of Technology. Graduated with a Good classification.":
+    "Ho Chi Minh City University of Technology. Graduated with a Very Good classification.":
       "Đại học Công nghệ TP. Hồ Chí Minh. Tốt nghiệp loại Giỏi.",
-    "Designed 20+ Mini Apps with the team, researched users on-site and built a reusable multi-industry template library.":
-      "Cùng đội ngũ thiết kế hơn 20 Mini App, nghiên cứu người dùng tại sự kiện và xây thư viện mẫu cho nhiều ngành.",
-    "Turned client requirements into user flows and layouts, contributing to 35+ apps, Mini Apps and templates.":
-      "Chuyển yêu cầu khách hàng thành luồng và bố cục, góp phần vào hơn 35 ứng dụng, Mini App và mẫu.",
-    "Designed wireframes and UI demos, partnering with sales and development teams on 350+ website projects.":
-      "Thiết kế wireframe và bản demo UI, phối hợp với đội sales và lập trình trong hơn 350 dự án website.",
+    "Designed 20+ Mini Apps with the team, researched users on-site, and built a multi-industry template library and customer retention features.":
+      "Cùng đội ngũ thiết kế hơn 20 Mini App, nghiên cứu người dùng tại sự kiện, xây thư viện mẫu đa ngành và tính năng giữ chân khách hàng.",
+    "Turned client requirements into user flows and layouts using a design system, then built demos and handed off designs. Contributed to 35+ apps, Mini Apps and templates.":
+      "Chuyển yêu cầu khách hàng thành user flow và bố cục theo design system, làm demo và bàn giao. Góp phần vào hơn 35 ứng dụng, Mini App và mẫu.",
+    "Designed wireframes, UI demos and interaction effects, partnering with sales and development teams on 350+ website projects.":
+      "Thiết kế wireframe, demo UI và hiệu ứng tương tác, phối hợp với sales và lập trình trong hơn 350 dự án website.",
 
-    // Dự án chọn lọc
+        // Dự án chọn lọc
     "Projects delivered": "Dự án thực hiện",
     "The fields I design in.": "Những lĩnh vực mình thiết kế.",
-    "Websites, mobile apps and brands, each shaped by the same habit: start from the person, then cut everything else.":
-      "Website, ứng dụng và thương hiệu, cùng một thói quen: bắt đầu từ con người, rồi lược bỏ phần thừa.",
+    "Digital products and brands, each shaped by the same habit: start from the person, then cut everything else.":
+      "Sản phẩm số và thương hiệu, cùng một thói quen: bắt đầu từ con người, rồi lược bỏ phần thừa.",
     "Website project": "Dự án website",
-    "Websites that explain one thing well": "Website nói rõ một điều",
-    "Landing pages and full websites, each built around one clear action. Part of teams working on 350+ website projects.":
-      "Landing page và website hoàn chỉnh, mỗi trang xoay quanh một hành động rõ ràng. Tham gia đội ngũ thực hiện hơn 350 dự án website.",
+    "Shaping stories on digital platforms": "Định hình câu chuyện trên nền tảng số",
+    "Turning business information into a story with a clear opening, highlights and call to action. Part of teams working on 350+ website projects.":
+      "Biến thông tin doanh nghiệp thành câu chuyện có mở đầu, điểm nhấn và lời kêu gọi rõ ràng trên website và landing page. Tham gia hỗ trợ hơn 350 dự án cùng đội ngũ.",
     "Mobile project": "Dự án di động",
-    "Mobile apps that fit one hand": "Ứng dụng vừa một bàn tay",
-    "Zalo Mini Apps and mobile apps where the next step is always obvious. Contributed to 35+ apps and templates.":
-      "Zalo Mini App và ứng dụng di động với bước tiếp theo luôn dễ thấy. Đã tham gia hơn 35 ứng dụng và mẫu.",
+    "The whole experience in one app": "Gói trọn trải nghiệm trong một ứng dụng",
+    "Browsing, ordering, rewards and return visits, all connected in Zalo Mini Apps and mobile apps. Contributed to 35+ apps and templates.":
+      "Từ khám phá thương hiệu đến đưa ra quyết định mua hàng và quay lại, tất cả liền mạch trên Zalo Mini App. Đã tham gia thực hiện hơn 35 ứng dụng và mẫu.",
     "Branding project": "Dự án thương hiệu",
-    "Brands with a clear voice": "Thương hiệu có tiếng nói rõ ràng",
-    "Banners, posters, logos and packaging that stay consistent everywhere they appear.":
-      "Banner, poster, logo và bao bì nhất quán ở mọi nơi xuất hiện.",
+    "Brand stories told through every image": "Kể lại câu chuyện thương hiệu qua từng hình ảnh",
+    "From logos and banners to posters and packaging, every image speaks in one voice so people recognize and remember the brand.":
+      "Từ logo, banner, poster đến bao bì, mỗi hình ảnh cùng một điểm nhấn đồng bộ để người xem nhận ra và nhớ thương hiệu.",
     "View Work": "Xem dự án",
     Role: "Vai trò",
     Tools: "Công cụ",
     Includes: "Bao gồm",
+    Skills: "Kỹ năng",
     "UI and UX design": "Thiết kế UI và UX",
     "Brand and visual design": "Thiết kế thương hiệu và hình ảnh",
     "Landing page, Full source": "Landing page, Mã nguồn đầy đủ",
     "Mini app, Mobile app": "Mini app, Ứng dụng di động",
     "Banner, Poster, Logo system, Packaging": "Banner, Poster, Bộ logo, Bao bì",
-
+    "User research, User flows, Prototype, UI templates":
+      "Nghiên cứu người dùng, User flow, Prototype, Mẫu giao diện",
+    "Brand identity, E-commerce visuals":
+      "Nhận diện thương hiệu, Hình ảnh thương mại điện tử",
     // Dự án khác
     "Additional work": "Dự án khác",
     "Landing pages, apps and brand systems. Everything from the folders.":
@@ -153,9 +157,9 @@
 
     // Giới thiệu
     "Design is more than beautiful interfaces. It tells a brand’s story and shapes the user journey.":
-      "Thiết kế không chỉ là giao diện đẹp. Đó là cách kể câu chuyện thương hiệu và dẫn dắt hành trình người dùng.",
+      "Thiết kế không chỉ là giao diện đẹp. Đó là cách kể câu chuyện thương hiệu và định hình hành trình người dùng.",
     "I’m Ngoc Sang, a designer specializing in websites, mobile apps and branding. My approach is clear, minimal and practical, with close attention to layout, content and consistency. I believe no design is ever perfect, only the solution that best fits the brand, the users and the product’s goals.":
-      "Mình là Ngọc Sang, chuyên thiết kế website, ứng dụng di động và thương hiệu. Mình làm việc theo hướng rõ ràng, tối giản, thực tế, chú trọng bố cục, nội dung và sự nhất quán. Mình tin không có thiết kế hoàn hảo, chỉ có giải pháp phù hợp nhất với thương hiệu, người dùng và mục tiêu sản phẩm.",
+      "Mình là Ngọc Sang, chuyên thiết kế sản phẩm số. Mình làm việc theo hướng rõ ràng, tối giản, thực tế, chú trọng bố cục, nội dung và sự nhất quán. Mình tin không có thiết kế hoàn hảo, chỉ có giải pháp phù hợp nhất với thương hiệu, người dùng và mục tiêu sản phẩm.",
 
     // Quyết định thiết kế
     "Decision principles": "Nguyên tắc quyết định",
